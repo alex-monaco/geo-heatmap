@@ -191,3 +191,20 @@ pip install progressbar2
 ```
 
 You probably have progressbar installed, which uses `maxval` as an argument for `__init__`. Progressbar2 uses `max_value`.
+
+## My Data
+
+My location history exports are gitignored and live in `Developer-Data` in iCloud Drive:
+
+```
+$DEVELOPER_DATA/git-repos/geo-heatmap/data/Location History Old/Records.json        # 2023 Takeout
+$DEVELOPER_DATA/git-repos/geo-heatmap/data/location-history-2026-04-21/location-history.json
+```
+
+Example:
+
+```bash
+python geo_heatmap.py "$DEVELOPER_DATA/git-repos/geo-heatmap/data/Location History Old/Records.json"
+```
+
+The generated `data/output/*.html` maps aren't saved anywhere; rerun the script to rebuild them.
